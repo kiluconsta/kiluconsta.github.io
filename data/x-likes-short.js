@@ -12,7 +12,6 @@ var DIV_LABELS = ["① Quickies"];
 
 var SOURCES = [
   null,
-  "https://video.twimg.com/tweet_video/G8lMsLZW8AAKbBO.mp4",
   "https://video.twimg.com/tweet_video/G97Ek7YXcAAHJaW.mp4",
   "https://video.twimg.com/tweet_video/G39SrQOWoAAtEMp.mp4",
   "https://video.twimg.com/tweet_video/HAK3zIXWsAAiE5h.mp4",
@@ -80,7 +79,6 @@ var SOURCES = [
   "https://video.twimg.com/amplify_video/1952164163008221185/vid/avc1/720x1280/GJ-knASkPlMULnO_.mp4",
   "https://video.twimg.com/amplify_video/1951471198560227328/vid/avc1/1080x1920/aIXfFQblehruCh_G.mp4",
   "https://video.twimg.com/amplify_video/1951828342208147456/vid/avc1/2160x2580/n1J_ORzFCW_0cHCc.mp4",
-  "https://video.twimg.com/amplify_video/1952036398371913728/vid/avc1/1080x1920/bPd2uHHPVL1il-D7.mp4",
   "https://video.twimg.com/amplify_video/1951703900362358786/vid/avc1/1080x1920/wWBHxDHhKTNBIF4r.mp4",
   "https://video.twimg.com/amplify_video/1951369540539129858/vid/avc1/1920x1080/WHgcci-Zso47yy7j.mp4",
   "https://video.twimg.com/amplify_video/1957221359265665024/vid/avc1/884x1280/1exagZjoZ400uJBM.mp4",
@@ -167,7 +165,6 @@ var SOURCES = [
   "https://video.twimg.com/amplify_video/1962834927637889024/vid/avc1/2160x3840/5Xq9fSFM9LcIwSfK.mp4",
   "https://video.twimg.com/amplify_video/1978159264448258050/vid/avc1/802x720/BXic6stUrVCCnVYS.mp4",
   "https://video.twimg.com/amplify_video/1773411314552930304/vid/avc1/720x1280/-y7wxtI5GG23AvzB.mp4",
-  "https://video.twimg.com/amplify_video/1958030726928166914/vid/avc1/1080x1920/EDNymv_mVrOzxuhi.mp4",
   "https://video.twimg.com/amplify_video/1980011218166239232/vid/avc1/1080x1920/72wWAVAW9Fl4PJc8.mp4",
   "https://video.twimg.com/amplify_video/1979261359524044801/vid/avc1/1080x1080/3D4gCajfY0abOUI5.mp4",
   "https://video.twimg.com/ext_tw_video/1979230865155559424/pu/vid/avc1/640x480/dlAUiglS2QICdLJ5.mp4",
