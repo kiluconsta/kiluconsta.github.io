@@ -1,10 +1,20 @@
-https://video.bsky.app/watch/did%3Aplc%3Av3pnwoonthpfzaxb2ka6e6pm/bafkreiasagukh5fq4fz5744o7ecprci4nnmh7vylrstbaiftakgui4ytpu/playlist.m3u8	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.bsky.app%2Fwatch%2Fdid%253Aplc%253Av3pnwoonthpfzaxb2ka6e6pm%2F
-https://n4.coomer.st/data/b3/7f/b37f86e09928e199b9a69a2c14b1147cc419ed20bbf933e2f3a0c2a0908356c4.mp4?f=0gr6nxyj4pafa4776n97e_source.mp4	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fn4.coomer.st%2Fdata%2Fb3%2F7f%2Fb37f86e09928e199b9a69a2c14b1147cc419
-https://n2.coomer.st/data/7a/4b/7a4be0acf265e42fde5a9be0ac2a942088836c95bf123c468d0272cf4b295c3d.mp4?f=0grior3h0x3o2av4m4s7a_source.mp4	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fn2.coomer.st%2Fdata%2F7a%2F4b%2F7a4be0acf265e42fde5a9be0ac2a94208883
-https://video.twimg.com/amplify_video/2035764863675572224/pl/y87QBfIGJKXxR4_w.m3u8?variant_version=3&tag=21	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2035764863675572224%2Fpl%2Fy87QBfI
-https://video.twimg.com/amplify_video/2047943320350121984/pl/7NX6HxoMFBn-VGuy.m3u8?tag=14&variant_version=1	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2047943320350121984%2Fpl%2F7NX6Hxo
-https://video.twimg.com/amplify_video/2047815252432338944/pl/8tz2Qf-Sn9flm2Pj.m3u8?tag=21&variant_version=1	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2047815252432338944%2Fpl%2F8tz2Qf-
-https://video.twimg.com/amplify_video/1922688203187761152/pl/VPGabh7fWunzfTzf.m3u8?tag=21&variant_version=1	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F1922688203187761152%2Fpl%2FVPGabh7
-https://video.twimg.com/ext_tw_video/1493283898675154947/pu/pl/XFer_o4xmKuZv6M7.m3u8?tag=12&variant_version=1	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.twimg.com%2Fext_tw_video%2F1493283898675154947%2Fpu%2Fpl%2FXFe
-https://video.twimg.com/ext_tw_video/1623192716891811840/pu/pl/-vwXoKcvHTW0qbVK.m3u8?tag=12&variant_version=1	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 24.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.twimg.com%2Fext_tw_video%2F1623192716891811840%2Fpu%2Fpl%2F-v
-https://video.twimg.com/amplify_video/2123145170934005760/vid/avc1/0/0/720x1234/B5lkDtQmuc29KFoI.mp4	Command failed: ffmpeg -hide_banner -loglevel error -y -ss 1.3 -i https://young-truth-052a.kiluconsta.workers.dev?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123145170934005760%2Fvid%2Favc1%2
+https://video.bsky.app/watch/did%3Aplc%3Av3pnwoonthpfzaxb2ka6e6pm/bafkreiasagukh5fq4fz5744o7ecprci4nnmh7vylrstbaiftakgui4ytpu/playlist.m3u8	spawn ffmpeg ENOENT
+https://media.redgifs.com/TruthfulMurkyCockatiel.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/KeenBlackUrson.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/DenseUnrealisticPikeperch.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/IdolizedCleverGnu.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/PerkyComposedFrigatebird.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/ThirstyOrchidLoris.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/CornyCrushingAmericanalligator.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/AntiquewhitePricklyXiphias.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/AlertPungentBrahmancow.mp4	spawn ffmpeg ENOENT
+https://media.redgifs.com/FunnyProfuseAfricanclawedfrog.mp4	spawn ffmpeg ENOENT
+https://n4.coomer.st/data/b3/7f/b37f86e09928e199b9a69a2c14b1147cc419ed20bbf933e2f3a0c2a0908356c4.mp4?f=0gr6nxyj4pafa4776n97e_source.mp4	spawn ffmpeg ENOENT
+https://n2.coomer.st/data/7a/4b/7a4be0acf265e42fde5a9be0ac2a942088836c95bf123c468d0272cf4b295c3d.mp4?f=0grior3h0x3o2av4m4s7a_source.mp4	spawn ffmpeg ENOENT
+https://video.twimg.com/amplify_video/2035764863675572224/pl/y87QBfIGJKXxR4_w.m3u8?variant_version=3&tag=21	spawn ffmpeg ENOENT
+https://video.twimg.com/amplify_video/2047943320350121984/pl/7NX6HxoMFBn-VGuy.m3u8?tag=14&variant_version=1	spawn ffmpeg ENOENT
+https://video.twimg.com/amplify_video/2047815252432338944/pl/8tz2Qf-Sn9flm2Pj.m3u8?tag=21&variant_version=1	spawn ffmpeg ENOENT
+https://video.twimg.com/amplify_video/1922688203187761152/pl/VPGabh7fWunzfTzf.m3u8?tag=21&variant_version=1	spawn ffmpeg ENOENT
+https://video.twimg.com/ext_tw_video/1493283898675154947/pu/pl/XFer_o4xmKuZv6M7.m3u8?tag=12&variant_version=1	spawn ffmpeg ENOENT
+https://video.twimg.com/ext_tw_video/1623192716891811840/pu/pl/-vwXoKcvHTW0qbVK.m3u8?tag=12&variant_version=1	spawn ffmpeg ENOENT
+https://video.twimg.com/amplify_video/2123145170934005760/vid/avc1/0/0/720x1234/B5lkDtQmuc29KFoI.mp4	spawn ffmpeg ENOENT
