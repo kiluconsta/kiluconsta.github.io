@@ -430,7 +430,6 @@ var SOURCES = [
   "https://video-t-1.twimg.com/ext_tw_video/1641199350104698885/pu/vid/720x1280/mIzk2ki2JNIBeIfx.mp4?tag=12",
   "https://video.twimg.com/ext_tw_video/1700510313215676417/pu/vid/avc1/720x1280/N7tSY1TKq5VUof9Z.mp4?tag=12",
   "https://video.twimg.com/amplify_video/1720295356658036736/vid/avc1/720x1280/HOPKwM1Y-Ztmzby1.mp4?tag=14",
-  "https://video.twimg.com/amplify_video/1721819102413520896/vid/avc1/720x720/gZrksLYLMIeHmo17.mp4?tag=14",
   "https://video.twimg.com/ext_tw_video/1707697737217798144/pu/vid/avc1/1080x1920/XTi00HkJl4zVGnZg.mp4?tag=14",
   "https://video.twimg.com/ext_tw_video/1716977306743312384/pu/vid/avc1/720x720/EyutjypOzzHq1QZi.mp4?tag=12",
   "https://video.twimg.com/amplify_video/1708449024611672064/vid/avc1/720x1280/keRo2jIpJVcz4AJf.mp4?tag=14",
