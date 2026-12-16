@@ -810,6 +810,7 @@ var SOURCES = [
         "https://video.twimg.com/amplify_video/2126696586348503040/pl/z8vEzfva-abO630S.m3u8?tag=29&variant_version=1",
         "https://video.twimg.com/amplify_video/2127144750746624000/pl/-tGMFN9R37rHM2Fb.m3u8?tag=29&variant_version=1",
         "https://video.twimg.com/amplify_video/2132328298168373248/pl/p0B1LxNJBbg8Apil.m3u8?tag=29",
+        "https://video.twimg.com/amplify_video/2095328990601043968/pl/epGg7EBUsaQGAAuw.m3u8?tag=29",
   null,
   { url: "https://video.twimg.com/amplify_video/2017376720597225472/pl/F6lRBjqB4-Fffe8r.m3u8?tag=21&variant_version=1", start: 144 },
   { url: "https://video.twimg.com/amplify_video/2107182427642753025/pl/mc_1Si5srS3Mw1bM.m3u8?tag=29&variant_version=1", start: 160 },
